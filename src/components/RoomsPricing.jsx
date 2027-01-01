@@ -152,9 +152,7 @@ export default function RoomsPricing() {
                   {/* Actions */}
                   <div className="space-y-2.5 pt-2">
                     <a
-                      href={`https://wa.me/${PG_INFO.whatsapp}?text=Hi!%20I%20want%20to%20reserve%20a%20bed%20in%20the%20${encodeURIComponent(room.title)}%20(₹11,000/mo)%20with%20₹1,000%20token.`}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="#demo-contact"
                       className="relative group overflow-hidden w-full py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
                     >
                       <MessageSquare className="w-4 h-4" />

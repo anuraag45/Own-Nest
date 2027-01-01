@@ -129,7 +129,7 @@ export default function Navbar() {
           {/* Action Buttons */}
           <div className="hidden md:flex items-center gap-2.5">
             <a
-              href={`tel:${PG_INFO.phone.replace(/\s+/g, '')}`}
+              href="#demo-contact"
               className="group flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-[#0F172A] bg-white hover:bg-[#E4F0FB] border border-[#D2E5F8] hover:border-[#0284C7]/40 rounded-full transition-all active:scale-95 shadow-xs"
             >
               <Phone className="w-3.5 h-3.5 text-[#0284C7] group-hover:rotate-12 transition-transform" />
@@ -184,11 +184,11 @@ export default function Navbar() {
 
             <div className="pt-3 border-t border-[#D2E5F8] flex flex-col gap-2">
               <a
-                href={`tel:${PG_INFO.phone.replace(/\s+/g, '')}`}
+                href="#demo-contact"
                 className="flex items-center justify-center gap-2 py-3 text-xs font-bold text-[#0F172A] bg-[#F0F6FC] hover:bg-[#E4F0FB] border border-[#D2E5F8] rounded-full active:scale-95 transition-all"
               >
                 <Phone className="w-4 h-4 text-[#0284C7]" />
-                <span>Call Manager ({PG_INFO.phone})</span>
+                <span>Demo call ({PG_INFO.phone})</span>
               </a>
 
               <a

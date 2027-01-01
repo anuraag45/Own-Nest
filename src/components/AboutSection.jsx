@@ -29,11 +29,11 @@ export default function AboutSection() {
               <div className="flex items-center justify-between pb-4 mb-4 border-b border-[#D2E5F8]">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#FF6B00] to-[#EA580C] text-white flex items-center justify-center font-bold text-base shadow-md">
-                    SV
+                    DH
                   </div>
                   <div>
                     <h3 className="font-display text-lg font-bold text-[#0F172A]">
-                      Sunil Varmora
+                      Demo Host
                     </h3>
                     <p className="text-xs text-[#0284C7] font-bold">
                       {OWNER_MESSAGE.ownerRole}
@@ -51,15 +51,15 @@ export default function AboutSection() {
 
               <div className="flex items-center gap-2 text-xs font-bold text-[#0F172A]">
                 <span className="w-6 h-0.5 bg-[#FF6B00]" />
-                <span>Sunil Varmora</span>
+                <span>Demo Host</span>
                 <span className="text-[#64748B] font-normal">• Resident Owner</span>
               </div>
             </div>
 
             <div className="pt-4 border-t border-[#D2E5F8] flex items-center justify-between flex-wrap gap-2 text-xs">
-              <span className="text-[#64748B]">Have questions for Sunil Varmora?</span>
+              <span className="text-[#64748B]">Have questions for Demo Host?</span>
               <a
-                href={`tel:${PG_INFO.phone.replace(/\s+/g, '')}`}
+                href="#demo-contact"
                 className="font-bold text-[#0284C7] hover:underline"
               >
                 Call {PG_INFO.phone}

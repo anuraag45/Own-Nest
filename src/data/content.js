@@ -1,13 +1,11 @@
 export const PG_INFO = {
   name: "Own Nest PG",
   tagline: "Premium Men's Accommodation",
-  address: "Satvik Apartment, Opposite Shilaj Lake, Shilaj",
+  address: "Demo address (not a real property address)",
   city: "Ahmedabad",
   state: "Gujarat",
-  pincode: "380059",
-  phone: "+91 99254 86478",
-  whatsapp: "919925486478",
-  email: "info@ownnestpg.com",
+  phone: "+91 00000 00000",
+  email: "contact@example.com",
   monthlyRent: 11000,
   securityDeposit: 11000,
   tokenAmount: 1000,
@@ -17,18 +15,15 @@ export const PG_INFO = {
   availableFor: "Only Boys / Men (Students & Working Professionals)",
   rating: "4.8",
   reviewCount: "500+ Hosted",
-  instagram: "https://www.instagram.com/ownnestpg/",
-  mapUrl: "https://maps.app.goo.gl/ewuc26nWD3QyoNma9",
-  mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.2982855523555!2d72.47346829622984!3d23.056762381390513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9b8849adcf7b%3A0x696b9967675fdf91!2sShilaj%20Lake%2C%20Shilaj%2C%20Ahmedabad%2C%20Gujarat%20380059!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
 };
 
 export const OWNER_MESSAGE = {
   title: "A Home Away from Home",
-  subtitle: "Message from Sunil Varmora (Resident Owner)",
-  ownerName: "Sunil Varmora",
+  subtitle: "Message from Demo Host (Resident Owner)",
+  ownerName: "Demo Host",
   ownerRole: "Resident Owner & Host",
   hostedCount: "500+ Residents Hosted",
-  message: "Hello! I am Sunil Varmora, and I would like to welcome you all to our beautiful Own Nest. Having hosted over 500+ students and young working professionals, we have earned wonderful reviews. I know staying far from home can be daunting, but we make sure this place feels genuinely like a home away from home. You'll find me interacting with residents regularly, resolving any requests, and ensuring a peaceful, respectful environment. Join us for a happy and hassle-free renting experience!",
+  message: "Hello! I am Demo Host, and I would like to welcome you all to our beautiful Own Nest. Having hosted over 500+ students and young working professionals, we have earned wonderful reviews. I know staying far from home can be daunting, but we make sure this place feels genuinely like a home away from home. You'll find me interacting with residents regularly, resolving any requests, and ensuring a peaceful, respectful environment. Join us for a happy and hassle-free renting experience!",
 };
 
 export const TRANSPORT_ITEMS = [
@@ -263,12 +258,7 @@ export const PROPERTY_RULES = [
 ];
 
 export const NEARBY_LANDMARKS = [
-  { name: "Shilaj Lake (Opposite)", distance: "1 min walk (50 m)", type: "Nature & Lake" },
-  { name: "Sindhu Bhavan Road (SBR)", distance: "5 mins (2.2 km)", type: "Cafes & Offices" },
-  { name: "SP Ring Road Shilaj Flyover", distance: "2 mins (800 m)", type: "Highway" },
-  { name: "SG Highway / Thaltej", distance: "8 mins (4.5 km)", type: "IT Hubs" },
-  { name: "Bopal Circle / South Bopal", distance: "6 mins (3.0 km)", type: "Shopping" },
-  { name: "Nirma / LJ / SAL Institutes", distance: "10-14 mins", type: "Colleges" },
+  { name: "Local amenities", distance: "Illustrative only", type: "Neighborhood" },
 ];
 
 export const GALLERY_ITEMS = [
@@ -305,7 +295,7 @@ export const GALLERY_ITEMS = [
   {
     id: 6,
     category: "Exterior",
-    title: "Opposite Shilaj Lake & Satvik Apt",
+    title: "Illustrative Property Exterior",
     image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80",
   },
 ];

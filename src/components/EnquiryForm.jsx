@@ -11,7 +11,7 @@ export default function EnquiryForm() {
         <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#E0F2FE] text-[#0369A1] rounded-full text-xs font-bold border border-[#BAE6FD]">
             <Sparkles className="w-3.5 h-3.5 text-[#0284C7]" />
-            <span>Direct Resident Owner Contact • No Middlemen</span>
+            <span>Demo Enquiry • No Real Contact</span>
           </div>
 
           <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
@@ -19,8 +19,12 @@ export default function EnquiryForm() {
           </h2>
 
           <p className="font-sans text-xs sm:text-sm text-[#475569] leading-relaxed">
-            Reach out directly via WhatsApp or Phone to check current room vacancies, book an on-site walkthrough, or lock your bed slot.
+            Explore the sample enquiry options below. This is a demo; no calls, messages, visits or bookings are processed.
           </p>
+        </div>
+
+        <div id="demo-contact" role="note" className="scroll-mt-28 max-w-5xl mx-auto mb-6 p-4 rounded-2xl border border-[#BAE6FD] bg-[#E0F2FE] text-[#0F172A] text-center text-sm">
+          <strong>Demo contact: {PG_INFO.phone}</strong><p className="mt-1">Phone, WhatsApp, email, social and map actions are illustrative only. No real contact is made.</p>
         </div>
 
         {/* 3 Main Direct Contact Cards */}
@@ -45,9 +49,7 @@ export default function EnquiryForm() {
 
             <div className="pt-6">
               <a
-                href={`https://wa.me/${PG_INFO.whatsapp}?text=Hi!%20I%20want%20to%20visit%20Own%20Nest%20PG%20Shilaj.%20Please%20share%20room%20availability.`}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#demo-contact"
                 className="w-full py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
               >
                 <MessageSquare className="w-4 h-4" />
@@ -76,7 +78,7 @@ export default function EnquiryForm() {
 
             <div className="pt-6">
               <a
-                href={`tel:${PG_INFO.phone.replace(/\s+/g, '')}`}
+                href="#demo-contact"
                 className="w-full py-3.5 rounded-full bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
               >
                 <Phone className="w-4 h-4 text-[#0284C7]" />
@@ -104,13 +106,11 @@ export default function EnquiryForm() {
 
             <div className="pt-6">
               <a
-                href={PG_INFO.mapUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#demo-contact"
                 className="w-full py-3.5 rounded-full bg-[#F0F6FC] hover:bg-[#E4F0FB] text-[#0F172A] border border-[#D2E5F8] font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-all active:scale-95"
               >
                 <MapPin className="w-4 h-4 text-[#0284C7]" />
-                <span>Open Google Map Location ↗</span>
+                <span>Map (Demo)</span>
               </a>
             </div>
           </div>
@@ -131,17 +131,13 @@ export default function EnquiryForm() {
 
           <div className="flex items-center gap-2 w-full sm:w-auto">
             <a
-              href={`https://wa.me/${PG_INFO.whatsapp}?text=Hi!%20I%20am%20interested%20in%20reserving%20a%204-sharing%20AC%20Room%20(₹11,000/mo)%20at%20Own%20Nest%20PG.`}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#demo-contact"
               className="flex-1 sm:flex-none px-4 py-2.5 rounded-full bg-[#F0F6FC] hover:bg-[#E4F0FB] text-[#0F172A] border border-[#D2E5F8] text-xs font-bold text-center transition-all"
             >
               4-Bed AC (₹11k) →
             </a>
             <a
-              href={`https://wa.me/${PG_INFO.whatsapp}?text=Hi!%20I%20am%20interested%20in%20reserving%20a%205-sharing%20Balcony%20AC%20Room%20(₹11,000/mo)%20at%20Own%20Nest%20PG.`}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#demo-contact"
               className="flex-1 sm:flex-none px-4 py-2.5 rounded-full bg-[#F0F6FC] hover:bg-[#E4F0FB] text-[#0F172A] border border-[#D2E5F8] text-xs font-bold text-center transition-all"
             >
               5-Bed Balcony (₹11k) →

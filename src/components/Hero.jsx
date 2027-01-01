@@ -52,7 +52,7 @@ export default function Hero() {
           <div className="flex items-center gap-3 text-[#475569] font-medium">
             <span className="flex items-center gap-1 text-[#0F172A] font-semibold">
               <MapPin className="w-3.5 h-3.5 text-[#0284C7]" />
-              Opp. Shilaj Lake, Ahmedabad
+              Shilaj, Ahmedabad
             </span>
           </div>
         </div>
@@ -154,7 +154,7 @@ export default function Hero() {
                   Schedule a Walk-In Tour 🏡
                 </h3>
                 <p className="text-xs text-[#475569] leading-relaxed">
-                  Visit anytime between <strong>8:00 AM – 9:30 PM</strong> (All 7 days). Inspect our AC rooms, meet the owner Sunil Varmora, and experience the peaceful campus vibe.
+                  Visit anytime between <strong>8:00 AM – 9:30 PM</strong> (All 7 days). Inspect our AC rooms, meet the owner Demo Host, and experience the peaceful campus vibe.
                 </p>
               </div>
 
@@ -192,21 +192,19 @@ export default function Hero() {
               {/* Direct Instant Action Buttons */}
               <div className="space-y-3 pt-1">
                 <a
-                  href={`https://wa.me/${PG_INFO.whatsapp}?text=Hi!%20I%20would%20like%20to%20schedule%20a%20visit%20to%20Own%20Nest%20PG%20Shilaj.`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#demo-contact"
                   className="relative group overflow-hidden w-full py-4 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all active:scale-95"
                 >
                   <MessageSquare className="w-4 h-4" />
-                  <span>Chat on WhatsApp ({PG_INFO.phone})</span>
+                  <span>Demo WhatsApp ({PG_INFO.phone})</span>
                 </a>
 
                 <a
-                  href={`tel:${PG_INFO.phone.replace(/\s+/g, '')}`}
+                  href="#demo-contact"
                   className="w-full py-3.5 rounded-full bg-[#F0F6FC] hover:bg-[#E4F0FB] text-[#0F172A] border border-[#D2E5F8] text-xs font-bold flex items-center justify-center gap-2 transition-all active:scale-95 shadow-2xs"
                 >
                   <Phone className="w-4 h-4 text-[#0284C7]" />
-                  <span>Call Manager ({PG_INFO.phone})</span>
+                  <span>Demo call ({PG_INFO.phone})</span>
                 </a>
               </div>
 

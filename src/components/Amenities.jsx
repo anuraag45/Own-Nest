@@ -126,9 +126,7 @@ export default function Amenities() {
           </div>
 
           <a
-            href={`https://wa.me/${PG_INFO.whatsapp}?text=Hi!%20I%20would%20like%20to%20visit%20Own%20Nest%20PG%20and%20taste%20the%20mess%20food.`}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#demo-contact"
             className="w-full sm:w-auto px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95 shrink-0"
           >
             <MessageSquare className="w-4 h-4" />

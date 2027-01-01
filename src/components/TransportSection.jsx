@@ -105,9 +105,7 @@ export default function TransportSection() {
                 {/* Card Action Link */}
                 <div className="p-4 pt-0">
                   <a
-                    href={`https://wa.me/${PG_INFO.whatsapp}?text=Hi!%20I%20want%20to%20know%20more%20about%20the%20${encodeURIComponent(item.title)}%20at%20Own%20Nest%20PG.`}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="#demo-contact"
                     className="w-full py-2.5 rounded-xl bg-[#F0F6FC] hover:bg-[#E4F0FB] text-[#0284C7] text-xs font-bold flex items-center justify-center gap-1.5 transition-colors"
                   >
                     <MessageSquare className="w-3.5 h-3.5" />
@@ -136,9 +134,7 @@ export default function TransportSection() {
           </div>
 
           <a
-            href={`https://wa.me/${PG_INFO.whatsapp}?text=Hi!%20I%20want%20to%20confirm%20the%20Own%20Nest%20PG%20van%20timings%20for%20my%20college.`}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#demo-contact"
             className="w-full sm:w-auto px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95 shrink-0"
           >
             <MessageSquare className="w-4 h-4" />

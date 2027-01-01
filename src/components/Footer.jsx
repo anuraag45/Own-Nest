@@ -20,7 +20,7 @@ export default function Footer() {
             <Logo isDarkBackground={true} />
             
             <p className="font-sans text-xs text-slate-400 leading-relaxed max-w-sm">
-              Own Nest PG is a premium men’s student and executive residence in Shilaj, Ahmedabad, managed directly with care by resident owner Sunil Varmora.
+              Own Nest PG is a premium men’s student and executive residence in Shilaj, Ahmedabad, managed directly with care by resident owner Demo Host.
             </p>
 
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-xs text-slate-300">
@@ -59,30 +59,28 @@ export default function Footer() {
               Location
             </h4>
             <a
-              href={PG_INFO.mapUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#demo-contact"
               className="flex items-start gap-2.5 text-xs text-slate-400 hover:text-white transition-colors mb-3 group"
             >
               <MapPin className="w-4 h-4 text-[#0284C7] shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
               <p className="leading-relaxed">
                 {PG_INFO.address},<br />
-                {PG_INFO.city}, {PG_INFO.state} - {PG_INFO.pincode}
+                {PG_INFO.city}, {PG_INFO.state}
               </p>
             </a>
             <p className="text-[11px] text-slate-500">
-              Opposite Shilaj Lake • 5 mins from Sindhu Bhavan Road
+              Exact location withheld for this demo
             </p>
           </div>
 
           {/* Col 5: Direct Contact */}
           <div>
             <h4 className="font-display text-sm font-bold text-white mb-4 uppercase tracking-wider">
-              Contact Us
+              Demo Contact
             </h4>
             <div className="space-y-2.5 text-xs">
               <a
-                href={`tel:${PG_INFO.phone.replace(/\s+/g, '')}`}
+                href="#demo-contact"
                 className="flex items-center gap-2 text-slate-300 hover:text-white transition-colors"
               >
                 <Phone className="w-3.5 h-3.5 text-[#0284C7]" />
@@ -90,9 +88,7 @@ export default function Footer() {
               </a>
 
               <a
-                href={`https://wa.me/${PG_INFO.whatsapp}`}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#demo-contact"
                 className="flex items-center gap-2 text-emerald-400 hover:underline"
               >
                 <MessageSquare className="w-3.5 h-3.5" />
@@ -100,17 +96,15 @@ export default function Footer() {
               </a>
 
               <a
-                href={PG_INFO.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#demo-contact"
                 className="flex items-center gap-2 text-slate-300 hover:text-pink-400 transition-colors"
               >
                 <Instagram className="w-3.5 h-3.5 text-pink-400" />
-                <span>Follow @ownnestpg</span>
+                <span>Instagram (Demo)</span>
               </a>
 
               <a
-                href={`mailto:${PG_INFO.email}`}
+                href="#demo-contact"
                 className="flex items-center gap-2 text-slate-300 hover:text-white transition-colors"
               >
                 <Mail className="w-3.5 h-3.5 text-[#0284C7]" />
